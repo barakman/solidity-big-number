@@ -118,7 +118,7 @@ This module supports the following operations:
 ### Prerequisites
 
 - `node 22.21.0`
-- `pnpm 8.9.2`
+- `pnpm 12.23.0`
 
 ### Installation
 
